@@ -1,1 +1,1 @@
-Welcome to the organization-of-sports-events wiki!
+Домашняя страница моего курсового проекта! Добро пожаловать!
